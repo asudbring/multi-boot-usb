@@ -175,6 +175,144 @@ wget https://geo.mirror.pkgbuild.com/iso/latest/sha256sums.txt.sig
 sha256sum -c sha256sums.txt 2>&1 | grep archlinux-x86_64.iso
 ```
 
+### Linux Mint
+
+**Official Source**:
+- URL: https://linuxmint.com/download.php
+- Recommended: Cinnamon Edition (most popular)
+- Size: ~2.5-3 GB
+
+**Download**:
+```bash
+# Linux Mint 22.1 Cinnamon (example - check website for latest)
+wget https://mirrors.layeronline.com/linuxmint/stable/22.1/linuxmint-22.1-cinnamon-64bit.iso
+```
+
+**Verification**:
+```bash
+# Download checksum from Linux Mint download page
+sha256sum linuxmint-22.1-cinnamon-64bit.iso
+# Compare with hash on official download page
+```
+
+### MX Linux
+
+**Official Source**:
+- URL: https://mxlinux.org/download-links/
+- Desktop options: Xfce (flagship), KDE, Fluxbox
+- Size: ~1.5-2 GB
+
+**Download**:
+```bash
+# MX Linux (check website for latest version)
+wget https://sourceforge.net/projects/mx-linux/files/Final/Xfce/MX-*_x64.iso
+```
+
+**Verification**:
+```bash
+# Download md5sum from MX Linux download page
+md5sum MX-*_x64.iso
+```
+
+### EndeavourOS
+
+**Official Source**:
+- URL: https://endeavouros.com/latest-release/
+- Arch-based with easy installer
+- Size: ~2-2.5 GB
+
+**Download**:
+```bash
+# EndeavourOS (check for latest version)
+wget https://github.com/endeavouros-team/ISO/releases/download/*/EndeavourOS_*.iso
+```
+
+**Verification**:
+```bash
+# Download checksum from GitHub releases page
+sha256sum EndeavourOS_*.iso
+```
+
+### Pop!_OS
+
+**Official Source**:
+- URL: https://pop.system76.com/
+- Choose: Intel/AMD or NVIDIA version
+- Size: ~2.5-3 GB
+
+**Download**:
+```bash
+# Pop!_OS Intel/AMD version (check for latest)
+wget https://iso.pop-os.org/*/amd64/intel/*/pop-os_*_amd64_intel_*.iso
+
+# Pop!_OS NVIDIA version
+wget https://iso.pop-os.org/*/amd64/nvidia/*/pop-os_*_amd64_nvidia_*.iso
+```
+
+**Verification**:
+```bash
+# Download SHA256 checksum from Pop!_OS download page
+sha256sum pop-os_*.iso
+```
+
+### Manjaro
+
+**Official Source**:
+- URL: https://manjaro.org/download/
+- Desktop options: KDE Plasma, GNOME, Xfce
+- Size: ~3-4 GB
+
+**Download**:
+```bash
+# Manjaro KDE (example - check website for latest)
+wget https://download.manjaro.org/kde/*/manjaro-kde-*-minimal-x86_64.iso
+```
+
+**Verification**:
+```bash
+# Download checksums from Manjaro download page
+sha256sum manjaro-kde-*-minimal-x86_64.iso
+```
+
+### Zorin OS
+
+**Official Source**:
+- URL: https://zorin.com/os/download/
+- Free editions: Core and Lite
+- Size: ~2.5-3 GB
+
+**Download**:
+- Manual download from website (requires form submission)
+- Choose between Core (modern) and Lite (lightweight)
+
+**Verification**:
+```bash
+# Checksum provided on download page
+sha256sum Zorin-OS-*.iso
+```
+
+### Fedora
+
+**Official Source**:
+- URL: https://fedoraproject.org/workstation/download
+- Desktop: Workstation edition
+- Size: ~2-2.5 GB
+
+**Download**:
+```bash
+# Fedora Workstation (check for latest version)
+wget https://download.fedoraproject.org/pub/fedora/linux/releases/*/Workstation/x86_64/iso/Fedora-Workstation-Live-x86_64-*.iso
+```
+
+**Verification**:
+```bash
+# Download CHECKSUM file
+wget https://download.fedoraproject.org/pub/fedora/linux/releases/*/Workstation/x86_64/iso/Fedora-Workstation-*-CHECKSUM
+
+# Verify
+sha256sum -c Fedora-Workstation-*-CHECKSUM 2>&1 | grep Fedora-Workstation-Live
+```
+
 ## Diagnostic Tools
 
 ### MemTest86+
@@ -308,6 +446,13 @@ Windows/
 Linux/
   ├── ubuntu-24.04-desktop-amd64.iso
   ├── kubuntu-24.04-desktop-amd64.iso
+  ├── linuxmint-22.1-cinnamon-64bit.iso
+  ├── MX-23-amd64.iso
+  ├── EndeavourOS-x86_64.iso
+  ├── pop-os_22.04_amd64_intel.iso
+  ├── manjaro-kde-24.0-minimal-x86_64.iso
+  ├── Zorin-OS-17-Core-64-bit.iso
+  ├── Fedora-Workstation-Live-x86_64-41.iso
   ├── cachyos-desktop-2024.02.01-x86_64.iso
   ├── systemrescue-11.00-amd64.iso
   ├── debian-12.5.0-amd64-DVD-1.iso

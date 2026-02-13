@@ -18,12 +18,19 @@ A comprehensive multiboot USB drive solution using Ventoy that allows you to ins
 - Windows 11 Enterprise
 - Windows Server 2025
 
-### Linux Distributions
-- Ubuntu/Kubuntu (latest LTS)
-- CachyOS (Arch-based)
-- SystemRescue
-- Debian 12 (stable)
-- Arch Linux
+### Linux Distributions (Top DistroWatch Picks)
+- **CachyOS** (#1 on DistroWatch) - Performance-optimized Arch-based
+- **Linux Mint** (#2) - User-friendly, Ubuntu/Debian-based
+- **MX Linux** (#3) - Lightweight, Debian-based
+- **Debian** (#4) - Universal OS, rock-solid stability
+- **EndeavourOS** (#5) - User-friendly Arch installer
+- **Pop!_OS** (#6) - System76's Ubuntu-based powerhouse
+- **Manjaro** (#7) - User-friendly Arch derivative
+- **Zorin OS** (#8) - Windows-like experience on Linux
+- **Fedora** (#9) - Cutting-edge, sponsored by Red Hat
+- **Ubuntu/Kubuntu** (#10) - Most popular Linux distribution
+- **SystemRescue** - Emergency recovery system
+- **Arch Linux** - Rolling-release, DIY base system
 
 ### Diagnostic Tools
 - MemTest86+ (RAM testing)
@@ -92,6 +99,13 @@ USB Drive (Ventoy Partition)/
 │   │   ├── Win11_Enterprise_*.iso
 │   │   └── WinServer2025_*.iso
 │   ├── Linux/
+│   │   ├── linuxmint-*.iso
+│   │   ├── MX-*.iso
+│   │   ├── EndeavourOS-*.iso
+│   │   ├── pop-os_*.iso
+│   │   ├── manjaro-*.iso
+│   │   ├── Zorin-OS-*.iso
+│   │   ├── Fedora-*.iso
 │   │   ├── ubuntu-*.iso
 │   │   ├── cachyos-*.iso
 │   │   ├── systemrescue-*.iso
