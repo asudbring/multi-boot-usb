@@ -1,0 +1,45 @@
+# Downloaded ISOs (too large for git)
+*.iso
+*.img
+
+# Compressed ISO files
+*.iso.gz
+*.iso.xz
+*.iso.bz2
+
+# Checksum files (download fresh from sources)
+*SUMS*
+*.md5
+*.sha256
+
+# Temporary files
+*.tmp
+*.temp
+~*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Downloaded Ventoy archives
+ventoy-*.tar.gz
+ventoy-*.zip
+
+# Mount points and temporary directories
+/mnt/
+/tmp/
+
+# Personal notes or local configurations
+notes.txt
+local-config/

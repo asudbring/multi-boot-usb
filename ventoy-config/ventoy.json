@@ -1,0 +1,135 @@
+{
+  "control": [
+    {
+      "VTOY_WIN11_BYPASS_CHECK": "1"
+    },
+    {
+      "VTOY_DEFAULT_SEARCH_ROOT": "/ISO"
+    }
+  ],
+  "theme": {
+    "display_mode": "CLI",
+    "ventoy_left": "5%",
+    "ventoy_top": "10%",
+    "ventoy_color": "#0000ff"
+  },
+  "menu_alias": [
+    {
+      "image": "/ISO/Windows/Win11_*_Pro_*.iso",
+      "alias": "Windows 11 Pro"
+    },
+    {
+      "image": "/ISO/Windows/Win11_*_Enterprise_*.iso",
+      "alias": "Windows 11 Enterprise"
+    },
+    {
+      "image": "/ISO/Windows/WinServer2025_*.iso",
+      "alias": "Windows Server 2025"
+    },
+    {
+      "image": "/ISO/Linux/ubuntu-*.iso",
+      "alias": "Ubuntu Linux"
+    },
+    {
+      "image": "/ISO/Linux/kubuntu-*.iso",
+      "alias": "Kubuntu Linux"
+    },
+    {
+      "image": "/ISO/Linux/cachyos-*.iso",
+      "alias": "CachyOS Linux"
+    },
+    {
+      "image": "/ISO/Linux/systemrescue-*.iso",
+      "alias": "SystemRescue"
+    },
+    {
+      "image": "/ISO/Linux/debian-*.iso",
+      "alias": "Debian Linux"
+    },
+    {
+      "image": "/ISO/Linux/archlinux-*.iso",
+      "alias": "Arch Linux"
+    },
+    {
+      "image": "/ISO/Tools/memtest86+-*.iso",
+      "alias": "MemTest86+ (RAM Test)"
+    },
+    {
+      "image": "/ISO/Tools/gparted-*.iso",
+      "alias": "GParted Live (Partition Manager)"
+    },
+    {
+      "image": "/ISO/Tools/clonezilla-*.iso",
+      "alias": "Clonezilla (Disk Cloning)"
+    },
+    {
+      "image": "/ISO/Tools/hdat2*.iso",
+      "alias": "HDAT2 (HDD Diagnostics)"
+    },
+    {
+      "image": "/ISO/Tools/ubcd*.iso",
+      "alias": "Ultimate Boot CD"
+    }
+  ],
+  "menu_tip": {
+    "left": "25%",
+    "top": "85%",
+    "color": "#ffff00",
+    "tips": [
+      {
+        "image": "/ISO/Windows/Win11_*.iso",
+        "tip": "Windows 11 - TPM/Secure Boot bypass enabled"
+      },
+      {
+        "image": "/ISO/Windows/WinServer*.iso",
+        "tip": "Windows Server 2025 - Enterprise server OS"
+      },
+      {
+        "image": "/ISO/Linux/ubuntu*.iso",
+        "tip": "Ubuntu - Popular Linux distribution, great for beginners"
+      },
+      {
+        "image": "/ISO/Linux/cachyos*.iso",
+        "tip": "CachyOS - Optimized Arch-based distribution"
+      },
+      {
+        "image": "/ISO/Linux/systemrescue*.iso",
+        "tip": "SystemRescue - Recovery and repair tools"
+      },
+      {
+        "image": "/ISO/Linux/debian*.iso",
+        "tip": "Debian - Stable, reliable Linux distribution"
+      },
+      {
+        "image": "/ISO/Linux/arch*.iso",
+        "tip": "Arch Linux - Rolling release, advanced users"
+      },
+      {
+        "image": "/ISO/Tools/memtest*.iso",
+        "tip": "MemTest86+ - Test your RAM for errors"
+      },
+      {
+        "image": "/ISO/Tools/gparted*.iso",
+        "tip": "GParted - Partition and format drives"
+      },
+      {
+        "image": "/ISO/Tools/clonezilla*.iso",
+        "tip": "Clonezilla - Clone and backup disks"
+      },
+      {
+        "image": "/ISO/Tools/hdat2*.iso",
+        "tip": "HDAT2 - Hard drive diagnostics and testing"
+      },
+      {
+        "image": "/ISO/Tools/ubcd*.iso",
+        "tip": "UBCD - Collection of diagnostic utilities"
+      }
+    ]
+  },
+  "auto_install": [
+    {
+      "image": "/ISO/Windows/Win11_*.iso",
+      "template": "/ventoy/auto_install/win11_bypass.xml"
+    }
+  ]
+}
