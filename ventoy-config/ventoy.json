@@ -51,6 +51,34 @@
       "alias": "Arch Linux"
     },
     {
+      "image": "/ISO/Linux/linuxmint-*.iso",
+      "alias": "Linux Mint"
+    },
+    {
+      "image": "/ISO/Linux/MX-*.iso",
+      "alias": "MX Linux"
+    },
+    {
+      "image": "/ISO/Linux/EndeavourOS*.iso",
+      "alias": "EndeavourOS"
+    },
+    {
+      "image": "/ISO/Linux/pop-os*.iso",
+      "alias": "Pop!_OS"
+    },
+    {
+      "image": "/ISO/Linux/manjaro-*.iso",
+      "alias": "Manjaro Linux"
+    },
+    {
+      "image": "/ISO/Linux/Zorin-OS*.iso",
+      "alias": "Zorin OS"
+    },
+    {
+      "image": "/ISO/Linux/Fedora-*.iso",
+      "alias": "Fedora Workstation"
+    },
+    {
       "image": "/ISO/Tools/memtest86+-*.iso",
       "alias": "MemTest86+ (RAM Test)"
     },
@@ -103,6 +131,34 @@
       {
         "image": "/ISO/Linux/arch*.iso",
         "tip": "Arch Linux - Rolling release, advanced users"
+      },
+      {
+        "image": "/ISO/Linux/linuxmint*.iso",
+        "tip": "Linux Mint - User-friendly, Windows-like experience"
+      },
+      {
+        "image": "/ISO/Linux/MX*.iso",
+        "tip": "MX Linux - Midweight, stable Debian-based distro"
+      },
+      {
+        "image": "/ISO/Linux/EndeavourOS*.iso",
+        "tip": "EndeavourOS - Arch-based with easy installer"
+      },
+      {
+        "image": "/ISO/Linux/pop-os*.iso",
+        "tip": "Pop!_OS - Ubuntu-based, optimized for gaming/developers"
+      },
+      {
+        "image": "/ISO/Linux/manjaro*.iso",
+        "tip": "Manjaro - User-friendly Arch-based distribution"
+      },
+      {
+        "image": "/ISO/Linux/Zorin*.iso",
+        "tip": "Zorin OS - Elegant, Windows-like Linux desktop"
+      },
+      {
+        "image": "/ISO/Linux/Fedora*.iso",
+        "tip": "Fedora - Cutting-edge, sponsored by Red Hat"
       },
       {
         "image": "/ISO/Tools/memtest*.iso",
